@@ -150,13 +150,10 @@ I am eager to apply my technical knowledge, contribute to innovative projects, a
 ## 📈 Contribution Activity
 
 <p align="center">
-  <a href="https://github.com/aniketashokbhise">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=aniketashokbhise&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph" />
-  </a>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aniketashokbhise&bg_color=0d1117&color=818cf8&line=6366f1&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph" />
 </p>
 
 ---
-
 <!--
 Enable the following Snake Animation section
 after successfully running the snake.yml workflow.
