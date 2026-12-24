@@ -1,5 +1,12 @@
-<h1 align="center">Aniket Bhise</h1>
-<p align="center"><b>@aniketashokbhise · Full Stack Developer (MERN)</b></p>
+<p align="center">
+  <img src="./banner.svg" width="100%" alt="Aniket Bhise, Fresher MERN Developer"/>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Building+a+School+LMS;React+%7C+Node.js+%7C+MongoDB;Fresher+open+to+work;Learning+something+new+every+day" alt="Typing animation"/>
+</p>
+
+<p align="center"><b>@aniketashokbhise</b></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Open%20to%20Work-Yes-0e9f6e?style=for-the-badge"/>
@@ -11,8 +18,10 @@
 
 ## 👋 About Me
 
+I’m a fresher looking for my first role or internship as a MERN developer. I’m building my skills through hands-on projects.
+
 - 🔭 Currently building a **School LMS**
-- 💬 Ask me about **Full Stack Development**
+- 💬 Ask me about **MERN Development**
 - ⚡ I learn something new in tech every day
 - 👨‍💻 [Portfolio](https://extraordinary-madeleine-6901e0.netlify.app/)
 - 📫 [aniketbhise449@gmail.com](mailto:aniketbhise449@gmail.com)
