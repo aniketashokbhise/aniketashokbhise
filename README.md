@@ -146,7 +146,6 @@ I am eager to apply my technical knowledge, contribute to innovative projects, a
 </p>
 
 ---
--->
 
 ## 🎯 Career Goals
 
