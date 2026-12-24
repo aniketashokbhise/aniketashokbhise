@@ -5,11 +5,11 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4338CA,100:9333EA&height=250&section=header&text=Aniket%20Ashok%20Bhise&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fresher%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18" width="100%" alt="Aniket Ashok Bhise" />
 </p>
 
-<!-- Animated Typing Introduction -->
+<!-- Animated Typing -->
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Hello+World!+I'm+Aniket;B.Tech+Graduate;Full+Stack+Developer;Web+and+Mobile+App+Development;Passionate+About+Software+Development;Open+to+Work+%7C+Fresher;Always+Learning+New+Technologies" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Hello+World!+I'm+Aniket;B.Tech+Graduate;Full+Stack+Developer;Web+and+Mobile+App+Development;Passionate+About+Software+Development;Open+to+Work+%7C+Fresher;Always+Learning+New+Technologies" alt="Typing Animation" />
   </a>
 </p>
 
@@ -21,7 +21,7 @@
   <img src="https://img.shields.io/badge/Developer-Fresher-9333EA?style=for-the-badge" />
 </p>
 
-<!-- Profile Visitors and Followers -->
+<!-- Profile Visitors -->
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=aniketashokbhise&label=Profile%20Views&color=6366f1&style=flat" alt="Profile Views" />
@@ -79,7 +79,7 @@ I am eager to apply my technical knowledge, contribute to innovative projects, a
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase&theme=dark" alt="Databases" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle" />
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
 </p>
 
 ### 📱 Mobile App Development
@@ -123,7 +123,7 @@ I am eager to apply my technical knowledge, contribute to innovative projects, a
 |---------|-------------|--------------|
 | 🏍️ **BikeSeva** | Bike servicing and spare parts management platform with web and mobile applications | MERN Stack, React Native |
 | 🤖 **AI Resume Analyzer** | AI-powered application for resume analysis and improvement suggestions | React, Node.js, AI API |
-| 🧠 **[Robust SQL Copilot](https://github.com/aniketashokbhise/Robust-SQL-Copilot)** | AI-powered system that converts natural language questions into SQL queries | Python, MySQL, AI |
+| 🧠 **[Robust SQL Copilot](https://github.com/aniketashokbhise/Robust-SQL-Copilot)** | Converts natural language questions into SQL queries | Python, MySQL, AI |
 | 🎓 **School LMS** | School learning management system | MERN Stack |
 
 <p align="center">
@@ -137,7 +137,7 @@ I am eager to apply my technical knowledge, contribute to innovative projects, a
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=aniketashokbhise&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=aniketashokbhise&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
   <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aniketashokbhise&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
@@ -150,10 +150,17 @@ I am eager to apply my technical knowledge, contribute to innovative projects, a
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aniketashokbhise&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Activity" />
+  <a href="https://github.com/aniketashokbhise">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=aniketashokbhise&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph" />
+  </a>
 </p>
 
 ---
+
+<!--
+Enable the following Snake Animation section
+after successfully running the snake.yml workflow.
+Remove the comment markers to display it.
 
 ## 🐍 Contribution Snake Animation
 
@@ -161,11 +168,13 @@ I am eager to apply my technical knowledge, contribute to innovative projects, a
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aniketashokbhise/aniketashokbhise/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aniketashokbhise/aniketashokbhise/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/aniketashokbhise/aniketashokbhise/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/aniketashokbhise/aniketashokbhise/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
 
 ---
+
+-->
 
 ## 🎯 Career Goals
 
