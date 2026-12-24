@@ -2,14 +2,14 @@
 <!-- Animated Header -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4338CA,100:9333EA&height=250&section=header&text=Aniket%20Ashok%20Bhise&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fresher%20%7C%20MERN%20Stack%20Developer&descAlignY=58&descSize=18" width="100%" alt="Aniket Ashok Bhise" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4338CA,100:9333EA&height=250&section=header&text=Aniket%20Ashok%20Bhise&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fresher%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18" width="100%" alt="Aniket Ashok Bhise" />
 </p>
 
-<!-- Animated Typing -->
+<!-- Animated Typing Introduction -->
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Hello+World!+I'm+Aniket;B.Tech+Graduate;Aspiring+MERN+Stack+Developer;Passionate+About+Full+Stack+Development;Open+to+Work+%7C+Fresher;Always+Learning+New+Technologies" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Hello+World!+I'm+Aniket;B.Tech+Graduate;Full+Stack+Developer;Web+and+Mobile+App+Development;Passionate+About+Software+Development;Open+to+Work+%7C+Fresher;Always+Learning+New+Technologies" alt="Typing SVG" />
   </a>
 </p>
 
@@ -21,7 +21,7 @@
   <img src="https://img.shields.io/badge/Developer-Fresher-9333EA?style=for-the-badge" />
 </p>
 
-<!-- Profile Visitors -->
+<!-- Profile Visitors and Followers -->
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=aniketashokbhise&label=Profile%20Views&color=6366f1&style=flat" alt="Profile Views" />
@@ -32,19 +32,21 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" alt="Coding" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+<img align="right" alt="Coding Animation" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
-I'm a **B.Tech graduate and aspiring MERN Stack Developer** with a passion for developing responsive, scalable, and user-friendly web applications.
+I'm a **B.Tech graduate and Full Stack Developer** passionate about building responsive, scalable, and user-friendly web and mobile applications.
 
-As a fresher, I am eager to apply my technical knowledge, contribute to innovative projects, and grow as a software developer.
+As a fresher, I have hands-on experience in frontend development, backend development, database management, REST API integration, and AI-powered applications through personal projects.
 
-- 🎓 Completed Bachelor of Technology
+I am eager to apply my technical knowledge, contribute to innovative projects, and grow as a software developer.
+
+- 🎓 B.Tech Graduate
+- 💻 Full Stack Developer
 - 💼 Open to full-time jobs and internships
-- 💻 Passionate about Full Stack Development
 - 🚀 Hands-on experience through personal projects
-- 🌱 Enthusiastic about learning new technologies
-- 💡 Interested in AI and Web Development
-- 💬 Ask me about React, JavaScript and MERN Stack
+- 🌐 Passionate about Web and Mobile App Development
+- 🤖 Interested in AI and emerging technologies
+- 🌱 Continuously learning and improving technical skills
 - 🎯 Seeking my first opportunity as a Software Developer
 - 📫 Email: **aniketbhise449@gmail.com**
 - 🌐 [Visit My Portfolio](https://extraordinary-madeleine-6901e0.netlify.app/)
@@ -55,22 +57,29 @@ As a fresher, I am eager to apply my technical knowledge, contribute to innovati
 
 ## 🛠️ Technologies & Tools
 
+### 💻 Programming Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,py&theme=dark" alt="Programming Languages" />
+</p>
+
 ### 🎨 Frontend Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind,sass&theme=dark" alt="Frontend Skills" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind,sass&theme=dark" alt="Frontend Technologies" />
 </p>
 
 ### ⚙️ Backend Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Backend Skills" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Backend Technologies" />
 </p>
 
 ### 🗄️ Databases
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase&theme=dark" alt="Database Skills" />
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase&theme=dark" alt="Databases" />
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle" />
 </p>
 
 ### 📱 Mobile App Development
@@ -80,10 +89,24 @@ As a fresher, I am eager to apply my technical knowledge, contribute to innovati
   <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" />
 </p>
 
+### 🤖 AI & API Integration
+
+<p align="left">
+  <img src="https://img.shields.io/badge/AI_Integration-9333EA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" />
+</p>
+
 ### 🔧 Development Tools
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,npm&theme=dark" alt="Development Tools" />
+</p>
+
+### 🚀 Deployment Platforms
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=netlify,vercel&theme=dark" alt="Deployment Platforms" />
 </p>
 
 ### ☁️ Technologies I'm Exploring
@@ -96,16 +119,16 @@ As a fresher, I am eager to apply my technical knowledge, contribute to innovati
 
 ## 🚀 Featured Projects
 
-| Project | Description | Technology |
-|---------|-------------|------------|
-| 🏍️ **BikeSeva** | Bike servicing and spare parts management platform | MERN, React Native |
-| 🤖 **AI Resume Analyzer** | AI-powered resume analysis and feedback application | React, Node.js, AI API |
-| 🧠 **[Robust SQL Copilot](https://github.com/aniketashokbhise/Robust-SQL-Copilot)** | Converts natural language questions into SQL queries | Python, MySQL, AI |
+| Project | Description | Technologies |
+|---------|-------------|--------------|
+| 🏍️ **BikeSeva** | Bike servicing and spare parts management platform with web and mobile applications | MERN Stack, React Native |
+| 🤖 **AI Resume Analyzer** | AI-powered application for resume analysis and improvement suggestions | React, Node.js, AI API |
+| 🧠 **[Robust SQL Copilot](https://github.com/aniketashokbhise/Robust-SQL-Copilot)** | AI-powered system that converts natural language questions into SQL queries | Python, MySQL, AI |
 | 🎓 **School LMS** | School learning management system | MERN Stack |
 
 <p align="center">
   <a href="https://github.com/aniketashokbhise?tab=repositories">
-    <img src="https://img.shields.io/badge/View_All_Projects-6366F1?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/Explore_All_My_Projects-6366F1?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
@@ -114,7 +137,7 @@ As a fresher, I am eager to apply my technical knowledge, contribute to innovati
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=aniketashokbhise&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=aniketashokbhise&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
   <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aniketashokbhise&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
@@ -127,18 +150,18 @@ As a fresher, I am eager to apply my technical knowledge, contribute to innovati
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aniketashokbhise&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aniketashokbhise&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Activity" />
 </p>
 
 ---
 
-## 🐍 Contribution Snake
+## 🐍 Contribution Snake Animation
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aniketashokbhise/aniketashokbhise/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aniketashokbhise/aniketashokbhise/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/aniketashokbhise/aniketashokbhise/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/aniketashokbhise/aniketashokbhise/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
 
@@ -147,8 +170,9 @@ As a fresher, I am eager to apply my technical knowledge, contribute to innovati
 ## 🎯 Career Goals
 
 - 🚀 Start my professional career as a Software Developer
-- 💻 Build scalable and user-friendly applications
-- 📚 Strengthen my full-stack development skills
+- 💻 Build scalable and user-friendly software applications
+- 📚 Strengthen my frontend and backend development skills
+- 📱 Develop innovative web and mobile applications
 - 🤖 Explore emerging technologies and AI integration
 - 🤝 Contribute to innovative software projects
 - 🌱 Continuously learn and grow as a developer
@@ -158,15 +182,22 @@ As a fresher, I am eager to apply my technical knowledge, contribute to innovati
 ## 💼 Open to Opportunities
 
 <p align="center">
-  <img src="https://img.shields.io/badge/MERN_Stack_Developer-6366F1?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Frontend_Developer-0EA5E9?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/React_Developer-0891B2?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Full_Stack_Developer-9333EA?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Software_Developer-22C55E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Frontend_Developer-0EA5E9?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Backend_Developer-6366F1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Web_Developer-0891B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/React_Developer-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
 </p>
 
 <p align="center">
-  <b>Available for full-time opportunities and internships.</b>
+  <b>Actively seeking entry-level software development opportunities.</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Full_Time-Available-22C55E?style=flat-square" />
+  <img src="https://img.shields.io/badge/Internship-Available-6366F1?style=flat-square" />
+  <img src="https://img.shields.io/badge/Location-India-FF9933?style=flat-square" />
 </p>
 
 ---
@@ -183,6 +214,9 @@ As a fresher, I am eager to apply my technical knowledge, contribute to innovati
   <a href="https://extraordinary-madeleine-6901e0.netlify.app/">
     <img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
+  <a href="https://github.com/aniketashokbhise">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
   <a href="https://twitter.com/aniketbhise8204">
     <img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" />
   </a>
@@ -193,10 +227,16 @@ As a fresher, I am eager to apply my technical knowledge, contribute to innovati
 
 ---
 
+<!-- Developer Quote -->
+
+<p align="center">
+  <i>"The best way to learn is to build, break, fix, and repeat."</i>
+</p>
+
 <!-- Animated Closing Message -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1500&color=818CF8&center=true&vCenter=true&width=600&lines=Always+Learning.;Always+Building.;Always+Growing.;Thank+You+For+Visiting+My+Profile!" alt="Closing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=818CF8&center=true&vCenter=true&width=600&lines=Always+Learning.;Always+Building.;Always+Growing.;Turning+Ideas+Into+Code.;Thank+You+For+Visiting+My+Profile!" alt="Animated Closing Message" />
 </p>
 
 <p align="center">
@@ -204,9 +244,9 @@ As a fresher, I am eager to apply my technical knowledge, contribute to innovati
 </p>
 
 <p align="center">
-  Made with ❤️ by Aniket Ashok Bhise
+  Made with ❤️ by <b>Aniket Ashok Bhise</b>
 </p>
 
 <!-- Animated Footer -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4338CA,100:9333EA&height=120&section=footer" width="100%" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4338CA,100:9333EA&height=120&section=footer" width="100%" alt="Animated Footer" />
